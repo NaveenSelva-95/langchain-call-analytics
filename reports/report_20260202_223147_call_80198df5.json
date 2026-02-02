@@ -1,0 +1,48 @@
+{
+  "report_id": "REP_20260202223147",
+  "timestamp": "2026-02-02T22:31:47.479896",
+  "call_details": {
+    "call_id": "call_80198df5",
+    "file_name": "01-Telephone Excellence(1).mp3",
+    "duration_seconds": 119.016,
+    "quality_score": 1.0
+  },
+  "transcription": {
+    "full_text": "everyone wants to be a winner the good music",
+    "language": "en",
+    "confidence": 0.8
+  },
+  "emotional_analysis": {
+    "primary_emotion": "neutral",
+    "emotion_scores": {
+      "anger": 0.0,
+      "joy": 0.0,
+      "sadness": 0.0,
+      "fear": 0.0,
+      "surprise": 0.0,
+      "neutral": 1.0
+    },
+    "overall_sentiment": "neutral"
+  },
+  "business_strategies": {
+    "improvement_points": [],
+    "sales_opportunities": [],
+    "operational_suggestions": []
+  },
+  "validation": {
+    "is_valid": true,
+    "confidence_score": 0.85,
+    "validation_notes": "Overall, the analysis is of good quality with a high confidence score. The transcription is accurate and the audio quality is excellent. However, there may be room for improvement in the emotion analysis and strategy generation components. The emotion analysis could potentially be refined to better capture subtle emotional cues. The strategies generated could also be more closely tied to the specific content and context of the call.",
+    "retry_count": 0
+  },
+  "processing_metadata": {
+    "processing_time": 0,
+    "agent_versions": {
+      "audio_validator": "1.0",
+      "transcriber": "1.0",
+      "emotion_analyzer": "1.0",
+      "strategy_generator": "1.0",
+      "final_validator": "1.0"
+    }
+  }
+}

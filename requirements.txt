@@ -1,0 +1,26 @@
+# Core dependencies
+langchain>=0.0.267
+openai>=0.27.8
+python-dotenv>=1.0.0
+
+# Audio processing
+SpeechRecognition>=3.10.0
+whisper>=1.1.10
+pydub>=0.25.1
+numpy>=1.24.3
+
+# File monitoring
+watchdog>=3.0.0
+
+# API (optional)
+fastapi>=0.100.0
+uvicorn>=0.22.0
+
+# NLP and ML
+transformers>=4.30.2
+torch>=2.0.1
+pandas>=2.0.3
+
+# Utilities
+tqdm>=4.65.0
+loguru>=0.7.0

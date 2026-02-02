@@ -1,0 +1,40 @@
+CALL ANALYSIS REPORT
+===================
+
+Call ID: call_80198df5
+File: 01-Telephone Excellence(1).mp3
+Duration: 119.02 seconds
+Quality Score: 1.00/1.0
+
+TRANSCRIPTION
+--------------
+everyone wants to be a winner the good music
+
+EMOTIONAL ANALYSIS
+------------------
+Primary Emotion: neutral
+Overall Sentiment: neutral
+Emotion Scores:
+  - anger: 0.00
+  - joy: 0.00
+  - sadness: 0.00
+  - fear: 0.00
+  - surprise: 0.00
+  - neutral: 1.00
+
+BUSINESS STRATEGIES
+-------------------
+Improvement Points:
+
+Sales Opportunities:
+
+Operational Suggestions:
+
+VALIDATION
+-----------
+Valid: Yes
+Confidence: 0.85/1.0
+Notes: Overall, the analysis is of good quality with a high confidence score. The transcription is accurate and the audio quality is excellent. However, there may be room for improvement in the emotion analysis and strategy generation components. The emotion analysis could potentially be refined to better capture subtle emotional cues. The strategies generated could also be more closely tied to the specific content and context of the call.
+
+
+Generated on: 2026-02-02T22:31:47.479896
